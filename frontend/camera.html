@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignAI - Camera</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="camera-page">
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">SignAI</div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="camera.html" class="nav-link active">Camera</a>
+                <a href="learn.html" class="nav-link">Learn</a>
+                <a href="history.html" class="nav-link">History</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+        </header>
+
+        <main class="camera-panel glass">
+            <section class="camera-shell neon-card">
+                <div class="camera-header">
+                    <span>Live Sign Translator</span>
+                    <button id="startCameraBtn" class="button ghost">Open Camera</button>
+                </div>
+                <div class="camera-content">
+                    <video id="cameraFeed" autoplay muted playsinline></video>
+                    <canvas id="captureCanvas" width="640" height="480" hidden></canvas>
+                </div>
+                <div class="camera-controls">
+                    <button id="captureBtn" class="button primary">Capture & Translate</button>
+                    <button id="autoBtn" class="button secondary">Auto Translate</button>
+                    <label class="toggle">
+                        <input id="speechToggle" type="checkbox" checked />
+                        <span>Voice Output</span>
+                    </label>
+                </div>
+                <div class="prediction-panel glass">
+                    <div class="prediction-copy">
+                        <h3>Prediction</h3>
+                        <p id="predictionText">Waiting for your gesture...</p>
+                    </div>
+                    <div class="prediction-metrics">
+                        <span>Confidence</span>
+                        <strong id="confidenceText">0%</strong>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="page-footer">
+        <p>SignAI &copy; 2026 — Real-time sign language translation for modern teams.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

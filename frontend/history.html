@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignAI - Translation History</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="history-page">
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">SignAI</div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="camera.html" class="nav-link">Camera</a>
+                <a href="learn.html" class="nav-link">Learn</a>
+                <a href="history.html" class="nav-link active">History</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+        </header>
+
+        <main class="content-panel glass">
+            <div class="page-header">
+                <h1>Translation History</h1>
+                <p>Review your recent sign language translations recorded by SignAI.</p>
+            </div>
+            <div class="history-table glass neon-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>Prediction</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyBody">
+                        <tr><td colspan="3">Loading history...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <footer class="page-footer">
+        <p>SignAI &copy; 2026 — Real-time sign language translation for modern teams.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

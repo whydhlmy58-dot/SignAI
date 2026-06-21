@@ -1,0 +1,1 @@
+"""SignAI AI model package."""

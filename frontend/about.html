@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignAI - About</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="about-page">
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">SignAI</div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="camera.html" class="nav-link">Camera</a>
+                <a href="learn.html" class="nav-link">Learn</a>
+                <a href="history.html" class="nav-link">History</a>
+                <a href="about.html" class="nav-link active">About</a>
+            </nav>
+        </header>
+
+        <main class="content-panel glass">
+            <div class="page-header">
+                <h1>About SignAI</h1>
+                <p>SignAI combines computer vision, AI, and a modern interface to make sign language translation accessible and interactive.</p>
+            </div>
+            <section class="about-grid">
+                <article class="about-card glass">
+                    <h2>Our Mission</h2>
+                    <p>Deliver a real-time translation experience using webcam input, AI inference, and live feedback.</p>
+                </article>
+                <article class="about-card glass">
+                    <h2>How it Works</h2>
+                    <p>The browser captures frames, sends them to Flask, and the backend uses MediaPipe + TensorFlow to infer the gesture.</p>
+                </article>
+                <article class="about-card glass">
+                    <h2>A Hackathon Build</h2>
+                    <p>This full stack project is designed for competition with actual dataset training and an integrated translation pipeline.</p>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <footer class="page-footer">
+        <p>SignAI &copy; 2026 — Real-time sign language translation for modern teams.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
